@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Lab Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏠 Home Lab Status Dashboard</h1>
+            <p class="subtitle">Last updated: <span id="lastUpdate">--</span></p>
+        </header>
+        
+        <div class="grid">
+            <div class="card">
+                <h3>🖥️ Unraid Server</h3>
+                <div class="status online">Online</div>
+                <p>Uptime: 15 days, 3 hours</p>
+            </div>
+            
+            <div class="card">
+                <h3>🛡️ AdGuard DNS</h3>
+                <div class="status online">Active</div>
+                <p>Blocked today: 1,247 ads</p>
+            </div>
+            
+            <div class="card">
+                <h3>🎬 Plex Media Server</h3>
+                <div class="status online">Online</div>
+                <p>Active streams: 2</p>
+            </div>
+            
+            <div class="card">
+                <h3>🌐 Network</h3>
+                <div class="status online">Healthy</div>
+                <p>Connected devices: 23</p>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
